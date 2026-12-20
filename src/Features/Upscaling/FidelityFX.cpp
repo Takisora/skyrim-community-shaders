@@ -151,7 +151,7 @@ void FidelityFX::Present(bool a_useFrameGeneration, bool a_isHDR)
 	configParameters.swapChain = swapChain.swapChain;
 	configParameters.onlyPresentGenerated = false;
 	configParameters.flags = 0;
-	configParameters.allowAsyncWorkloads = true;
+	configParameters.allowAsyncWorkloads = false;
 
 	auto renderSize = float2{ (float)globals::game::graphicsState->screenWidth, (float)globals::game::graphicsState->screenHeight } * upscaling.resolutionScale;
 
